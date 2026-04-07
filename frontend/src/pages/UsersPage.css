@@ -1,0 +1,25 @@
+
+.modal {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.modal input,
+.modal select,
+.modal textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0; 
+}
+
+.modal .form-group {
+  min-width: 0;
+}
+
+.modal-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}

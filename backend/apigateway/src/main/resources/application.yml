@@ -1,0 +1,24 @@
+server:
+  port: 8087
+
+spring:
+  application:
+    name: apigateway
+  # All routes are defined in GatewayConfig.java
+  # DO NOT add spring.cloud.gateway.routes here — duplicate routes cause
+  # yml routes (with no JWT logic) to intercept before GatewayConfig routes
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    urls:
+      - name: Auth Service
+        url: /v3/api-docs/auth-service
+      - name: User Service
+        url: /v3/api-docs/user-service
+      - name: Performance Service
+        url: /v3/api-docs/performance-service
+      - name: Recommendation Service
+        url: /v3/api-docs/recommendation-service
+  api-docs:
+    path: /v3/api-docs

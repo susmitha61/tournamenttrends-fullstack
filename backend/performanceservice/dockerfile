@@ -1,0 +1,4 @@
+FROM amazoncorretto:21-alpine-jdk
+WORKDIR /usr/src
+COPY target/performanceservice-0.0.1-SNAPSHOT.jar /usr/src/performanceservice-0.0.1-SNAPSHOT.jar
+ENTRYPOINT ["java", "-jar", "performanceservice-0.0.1-SNAPSHOT.jar"]

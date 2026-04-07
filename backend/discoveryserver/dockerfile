@@ -1,0 +1,4 @@
+FROM amazoncorretto:21-alpine-jdk
+WORKDIR /usr/src
+COPY target/discoveryserver-0.0.1-SNAPSHOT.jar /usr/src/discoveryserver-0.0.1-SNAPSHOT.jar
+ENTRYPOINT ["java", "-jar", "discoveryserver-0.0.1-SNAPSHOT.jar"]

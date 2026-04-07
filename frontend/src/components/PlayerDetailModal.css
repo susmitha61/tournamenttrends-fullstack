@@ -1,0 +1,101 @@
+.player-modal {
+  background: var(--card);
+  border: 1px solid var(--border2);
+  border-radius: 16px;
+  width: 100%; max-width: 860px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  animation: slideUp 0.2s ease;
+}
+
+.pm-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 28px;
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0;
+  background: var(--card);
+  z-index: 10;
+}
+.pm-avatar {
+  width: 56px; height: 56px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #c2410c);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; font-weight: 700; color: #fff;
+  flex-shrink: 0;
+}
+.pm-title-block { flex: 1; overflow: hidden; }
+.pm-name { font-size: 1.8rem; letter-spacing: 2px; line-height: 1; margin-bottom: 4px; }
+.pm-meta { font-size: 0.8rem; color: var(--muted); }
+.pm-header-right {
+  display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+}
+.pm-rating {}
+
+.pm-body { padding: 24px 28px; }
+
+.pm-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.pm-kpi {
+  background: var(--card2); border: 1px solid var(--border);
+  border-radius: 10px; padding: 14px 16px;
+  display: flex; flex-direction: column; gap: 4px;
+  position: relative; overflow: hidden;
+}
+.pm-kpi::after {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--muted);
+}
+.pm-kpi.perf::after { background: var(--accent); }
+.kpi-v {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.5rem; font-weight: 600; color: var(--text);
+}
+.kpi-l { font-size: 0.72rem; color: var(--muted); }
+
+.pm-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+.pm-stat-block {
+  background: var(--card2); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px;
+}
+.stat-block-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.85rem; letter-spacing: 2px;
+  color: var(--accent); margin-bottom: 12px;
+}
+.stat-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 5px 0; border-bottom: 1px solid var(--border);
+}
+.stat-row:last-child { border-bottom: none; }
+.stat-key { font-size: 0.78rem; color: var(--label); }
+.stat-val {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem; font-weight: 600; color: var(--text2);
+}
+.bold-stat { font-weight: 700; color: var(--text); }
+
+.pm-seasons { margin-bottom: 20px; }
+.seasons-table-wrap { overflow-x: auto; border-radius: 8px; border: 1px solid var(--border); }
+
+.pm-footer {
+  display: flex; gap: 12px; justify-content: flex-end;
+  padding-top: 16px; border-top: 1px solid var(--border);
+}
+
+@media (max-width: 700px) {
+  .pm-stats-grid { grid-template-columns: 1fr; }
+  .pm-kpi-row { grid-template-columns: 1fr 1fr; }
+}

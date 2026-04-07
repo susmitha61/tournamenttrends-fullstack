@@ -1,0 +1,4 @@
+FROM amazoncorretto:21-alpine-jdk
+WORKDIR /usr/src
+COPY target/sampleconfigserver-0.0.1-SNAPSHOT.jar /usr/src/sampleconfigserver-0.0.1-SNAPSHOT.jar
+ENTRYPOINT ["java", "-jar", "sampleconfigserver-0.0.1-SNAPSHOT.jar"]
